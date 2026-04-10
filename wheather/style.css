@@ -1,0 +1,45 @@
+/* Weather Widget */
+.weather-container {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    background: rgba(0,0,0,0.8);
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+    width: 220px;
+    z-index: 1000;
+}
+
+/* Input */
+.weather-container input {
+    width: 65%;
+    padding: 6px;
+    border-radius: 5px;
+    border: none;
+}
+
+.weather-container button {
+    padding: 6px;
+    border: none;
+    background: #05a081;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Weather Info */
+#weatherBox {
+    margin-top: 10px;
+}
+
+/* Mobile Responsive */
+@media(max-width: 600px){
+    .weather-container {
+        width: 90%;
+        left: 5%;
+        right: 5%;
+        top: auto;
+        bottom: 10px;
+    }
+}
